@@ -1,7 +1,7 @@
 import { FaRegSmile, FaShieldAlt, FaTeethOpen, FaTooth, FaWhatsapp } from "react-icons/fa";
 
 const whatsappUrl =
-  "https://wa.me/5513988565225?text=Ol%C3%A1%2C%20encontrei%20o%20site%20da%20Cl%C3%ADnica%20Lumea%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20uma%20avalia%C3%A7%C3%A3o.";
+  "https://wa.me/5513988565225?text=Ol%C3%A1%21%20Quero%20um%20website%20estrat%C3%A9gico.";
 
 const treatments = [
   {
@@ -237,7 +237,7 @@ export default function Home() {
         <a href="https://mendoncavitor.com.br" target="_blank" rel="noreferrer">Site por Vitor Mendonça ↗</a>
       </footer>
 
-      <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir contato com a clínica no WhatsApp">
+      <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir WhatsApp para solicitar um website estratégico">
         <FaWhatsapp aria-hidden="true" focusable="false" />
       </a>
     </>
