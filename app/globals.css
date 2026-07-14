@@ -205,28 +205,7 @@ h1 { margin-bottom: 1.7rem; max-width: 820px; overflow-wrap: break-word; color: 
 }
 .floating-cta:hover { transform: translateY(-3px) scale(1.04); background: #20bd5a; box-shadow: 0 16px 36px rgba(11, 48, 50, .34); }
 .floating-cta:focus-visible { outline-color: #25d366; }
-.whatsapp-bubble {
-  width: 29px;
-  height: 29px;
-  position: relative;
-  display: grid;
-  place-items: center;
-  border: 2px solid currentColor;
-  border-radius: 50%;
-}
-.whatsapp-bubble::after {
-  content: "";
-  width: 7px;
-  height: 7px;
-  position: absolute;
-  left: -2px;
-  bottom: -3px;
-  border-left: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: rotate(-12deg) skew(-18deg);
-  background: #25d366;
-}
-.whatsapp-bubble > span { font-size: 16px; line-height: 1; transform: rotate(-22deg); }
+.floating-cta svg { width: 29px; height: 29px; display: block; }
 
 @media (max-width: 1100px) {
   :root { --section: min(100% - 3rem, 960px); }

@@ -1,3 +1,5 @@
+import { FaWhatsapp } from "react-icons/fa";
+
 const whatsappUrl =
   "https://wa.me/5513988565225?text=Ol%C3%A1%2C%20Vitor%21%20Vi%20o%20projeto%20conceitual%20Cl%C3%ADnica%20Lumea%20e%20quero%20um%20site%20assim%20para%20minha%20cl%C3%ADnica.";
 
@@ -40,11 +42,6 @@ const faqs = [
     answer:
       "O WhatsApp facilita informações sobre horários e avaliação. Orientações clínicas e diagnósticos dependem de atendimento profissional presencial.",
   },
-  {
-    question: "Este é o site de uma clínica real?",
-    answer:
-      "Não. Clínica Lumea é um projeto conceitual de portfólio criado para demonstrar estratégia, design e conversão para clínicas odontológicas.",
-  },
 ];
 
 export default function Home() {
@@ -69,7 +66,7 @@ export default function Home() {
       />
 
       <div className="concept-bar">
-        Projeto conceitual de portfólio — não representa uma clínica real
+        Projeto conceitual de portfólio
       </div>
 
       <header className="site-header">
@@ -249,9 +246,7 @@ export default function Home() {
       </footer>
 
       <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir demonstração de contato no WhatsApp">
-        <span className="whatsapp-bubble" aria-hidden="true">
-          <span>☎</span>
-        </span>
+        <FaWhatsapp aria-hidden="true" focusable="false" />
       </a>
     </>
   );
