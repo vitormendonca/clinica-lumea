@@ -7,13 +7,13 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("x-forwarded-host") ?? requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
-  const socialImage = `${origin}/og.png`;
+  const socialImage = `${origin}/images/consultorio.jpg`;
 
   return {
     metadataBase: new URL(origin),
-    title: "Clínica Lumea | Projeto conceitual odontológico",
+    title: "Clínica Lumea | Odontologia para toda a família em Santos",
     description:
-      "Projeto conceitual de website minimalista para clínica odontológica familiar, com foco em conversão, WhatsApp e experiência móvel.",
+      "Prevenção, estética, ortodontia e reabilitação com atendimento odontológico claro e acolhedor em Santos.",
     authors: [{ name: "Vitor Mendonça", url: "https://mendoncavitor.com.br" }],
     alternates: { canonical: origin },
     robots: { index: false, follow: false },
@@ -22,14 +22,14 @@ export async function generateMetadata(): Promise<Metadata> {
       locale: "pt_BR",
       url: origin,
       title: "Clínica Lumea — cuidado odontológico para toda a família",
-      description: "Um projeto conceitual minimalista criado para clínicas odontológicas.",
+      description: "Prevenção, estética, ortodontia e reabilitação com atendimento claro e acolhedor em Santos.",
       siteName: "Clínica Lumea",
-      images: [{ url: socialImage, width: 1536, height: 896, alt: "Clínica Lumea — projeto conceitual" }],
+      images: [{ url: socialImage, width: 1600, height: 1067, alt: "Consultório da Clínica Lumea" }],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Clínica Lumea — projeto conceitual",
-      description: "Website minimalista criado para demonstrar conversão em clínicas odontológicas.",
+      title: "Clínica Lumea — odontologia para toda a família",
+      description: "Cuidado odontológico claro e acolhedor em Santos.",
       images: [socialImage],
     },
   };

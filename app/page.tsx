@@ -1,7 +1,7 @@
 import { FaWhatsapp } from "react-icons/fa";
 
 const whatsappUrl =
-  "https://wa.me/5513988565225?text=Ol%C3%A1%2C%20Vitor%21%20Vi%20o%20projeto%20conceitual%20Cl%C3%ADnica%20Lumea%20e%20quero%20um%20site%20assim%20para%20minha%20cl%C3%ADnica.";
+  "https://wa.me/5513988565225?text=Ol%C3%A1%2C%20encontrei%20o%20site%20da%20Cl%C3%ADnica%20Lumea%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20uma%20avalia%C3%A7%C3%A3o.";
 
 const treatments = [
   {
@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "A clínica atende crianças e adultos?",
     answer:
-      "Este projeto foi pensado para uma clínica familiar, com jornadas específicas para diferentes idades. Em um projeto real, as especialidades atendidas são confirmadas pela clínica.",
+      "Sim. A Clínica Lumea oferece cuidado odontológico para diferentes fases da vida, com uma abordagem adequada às necessidades de crianças e adultos.",
   },
   {
     question: "Posso tirar dúvidas pelo WhatsApp?",
@@ -45,29 +45,20 @@ const faqs = [
 ];
 
 export default function Home() {
-  const creativeWork = {
+  const website = {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    name: "Clínica Lumea — projeto conceitual",
+    "@type": "WebSite",
+    name: "Clínica Lumea",
     description:
-      "Projeto conceitual de website para clínica odontológica familiar, com foco em conversão e experiência móvel.",
-    creator: {
-      "@type": "Person",
-      name: "Vitor Mendonça",
-      url: "https://mendoncavitor.com.br",
-    },
+      "Cuidado odontológico para toda a família em Santos, com prevenção, estética e reabilitação.",
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(creativeWork) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }}
       />
-
-      <div className="concept-bar">
-        Projeto conceitual de portfólio
-      </div>
 
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Clínica Lumea — início">
@@ -83,7 +74,7 @@ export default function Home() {
         </nav>
 
         <a className="button button-small" href={whatsappUrl} target="_blank" rel="noreferrer">
-          <span className="header-cta-label">Testar agendamento</span> <span aria-hidden="true">↗</span>
+          <span className="header-cta-label">Agendar avaliação</span> <span aria-hidden="true">↗</span>
         </a>
       </header>
 
@@ -97,36 +88,30 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button" href={whatsappUrl} target="_blank" rel="noreferrer">
-                Testar agendamento <span aria-hidden="true">→</span>
+                Agendar avaliação <span aria-hidden="true">→</span>
               </a>
               <a className="text-link" href="#tratamentos">Conhecer tratamentos <span aria-hidden="true">↓</span></a>
             </div>
-            <p className="demo-note">Demonstração: o contato abre uma conversa com o criador deste projeto.</p>
           </div>
 
-          <div className="hero-visual" aria-label="Ilustração abstrata de uma profissional de odontologia">
+          <div className="hero-visual">
             <div className="visual-orbit visual-orbit-one" />
             <div className="visual-orbit visual-orbit-two" />
             <div className="portrait-card">
-              <div className="portrait-light" />
-              <div className="portrait-person">
-                <div className="portrait-hair" />
-                <div className="portrait-face" />
-                <div className="portrait-body" />
-              </div>
+              <img src="/images/hero-atendimento.jpg" alt="Atendimento odontológico cuidadoso durante uma avaliação" width="1600" height="1067" fetchPriority="high" />
             </div>
             <div className="visual-proof">
               <span className="proof-icon" aria-hidden="true">✓</span>
               <span><strong>Informação clara</strong> em cada etapa</span>
             </div>
             <div className="visual-contact">
-              <span>Canal de demonstração</span>
-              <strong>WhatsApp integrado</strong>
+              <span>Fale com a equipe</span>
+              <strong>Agendamento pelo WhatsApp</strong>
             </div>
           </div>
         </section>
 
-        <section className="trust-strip section-shell" aria-label="Diferenciais do projeto">
+        <section className="trust-strip section-shell" aria-label="Diferenciais da clínica">
           <div><span aria-hidden="true">◎</span> Atendimento infantil e adulto</div>
           <div><span aria-hidden="true">◷</span> Avaliação com hora marcada</div>
           <div><span aria-hidden="true">◇</span> Experiência acessível e clara</div>
@@ -156,21 +141,18 @@ export default function Home() {
         </section>
 
         <section className="clinic section-shell section-space" id="clinica">
-          <div className="clinic-visual" aria-hidden="true">
-            <div className="room-wall" />
-            <div className="room-window" />
-            <div className="room-chair"><span /></div>
-            <div className="room-counter" />
+          <div className="clinic-visual">
+            <img src="/images/consultorio.jpg" alt="Consultório odontológico moderno, iluminado e equipado" width="1600" height="1067" loading="lazy" />
           </div>
           <div className="clinic-copy">
             <p className="eyebrow"><span aria-hidden="true" /> A clínica</p>
             <h2>Um ambiente que transmite calma antes mesmo da consulta.</h2>
             <p>
-              No projeto real, esta seção apresenta a estrutura verdadeira da clínica, acessibilidade, localização e os detalhes que ajudam o paciente a se sentir seguro.
+              Espaços organizados, tecnologia para apoiar o diagnóstico e uma experiência pensada para que cada paciente se sinta bem recebido.
             </p>
             <ul className="check-list">
-              <li><span aria-hidden="true">✓</span> Informações objetivas sobre a estrutura</li>
-              <li><span aria-hidden="true">✓</span> Fotos próprias e autorizadas</li>
+              <li><span aria-hidden="true">✓</span> Ambiente confortável e acessível</li>
+              <li><span aria-hidden="true">✓</span> Equipamentos para avaliação completa</li>
               <li><span aria-hidden="true">✓</span> Orientação clara para a primeira visita</li>
             </ul>
             <a className="text-link" href="#contato">Ver como entrar em contato <span aria-hidden="true">↓</span></a>
@@ -183,17 +165,16 @@ export default function Home() {
               <p className="eyebrow"><span aria-hidden="true" /> Equipe</p>
               <h2>Confiança começa por saber quem vai cuidar de você.</h2>
             </div>
-            <p>Perfis reais entram aqui somente com nome, formação, registro profissional e fotos confirmados pela clínica.</p>
+            <p>Uma equipe integrada, com diferentes áreas de atuação, para acompanhar cada etapa do seu cuidado.</p>
           </div>
-          <div className="team-grid">
-            {["Clínica geral", "Ortodontia", "Reabilitação"].map((area, index) => (
-              <article className="team-card" key={area}>
-                <div className={`team-avatar team-avatar-${index + 1}`} aria-hidden="true"><span /></div>
-                <span className="profile-label">Perfil ilustrativo</span>
-                <h3>{area}</h3>
-                <p>Dados profissionais definidos e validados pela clínica antes da publicação.</p>
-              </article>
-            ))}
+          <div className="team-feature">
+            <img src="/images/atendimento.jpg" alt="Profissional analisando imagens odontológicas para planejar o atendimento" width="1600" height="1067" loading="lazy" />
+            <div className="team-feature-copy">
+              <p className="eyebrow"><span aria-hidden="true" /> Cuidado integrado</p>
+              <h3>Planejamento compartilhado para decisões mais seguras.</h3>
+              <p>Clínica geral, ortodontia e reabilitação trabalham de forma coordenada para oferecer um acompanhamento claro e individualizado.</p>
+              <a className="text-link" href={whatsappUrl} target="_blank" rel="noreferrer">Conhecer a equipe <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </section>
 
@@ -226,26 +207,26 @@ export default function Home() {
 
         <section className="contact section-shell" id="contato">
           <div>
-            <p className="eyebrow eyebrow-light"><span aria-hidden="true" /> Projeto para conversão</p>
-            <h2>Quer uma experiência assim para sua clínica?</h2>
-            <p>Veja como um site minimalista, rápido e estratégico pode transformar visitas em conversas qualificadas.</p>
+            <p className="eyebrow eyebrow-light"><span aria-hidden="true" /> Estamos perto de você</p>
+            <h2>Pronto para cuidar do seu sorriso?</h2>
+            <p>Converse com nossa equipe, tire suas dúvidas iniciais e encontre um horário para sua avaliação.</p>
           </div>
           <div className="contact-actions">
             <a className="button button-light" href={whatsappUrl} target="_blank" rel="noreferrer">
-              Falar com o Vitor <span aria-hidden="true">↗</span>
+              Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
             </a>
-            <span>WhatsApp · mensagem de demonstração</span>
+            <span>Atendimento direto pelo WhatsApp</span>
           </div>
         </section>
       </main>
 
       <footer className="site-footer section-shell">
         <div className="brand footer-brand"><span className="brand-mark" aria-hidden="true">+</span><span>Clínica Lumea</span></div>
-        <p>Projeto conceitual para clínicas odontológicas.</p>
-        <a href="https://mendoncavitor.com.br" target="_blank" rel="noreferrer">Criado por Vitor Mendonça ↗</a>
+        <p>Odontologia próxima, clara e acolhedora.</p>
+        <a href="https://mendoncavitor.com.br" target="_blank" rel="noreferrer">Site por Vitor Mendonça ↗</a>
       </footer>
 
-      <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir demonstração de contato no WhatsApp">
+      <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir contato com a clínica no WhatsApp">
         <FaWhatsapp aria-hidden="true" focusable="false" />
       </a>
     </>
