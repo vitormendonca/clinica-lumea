@@ -161,11 +161,11 @@ export default function Home() {
 
         <section className="dentist-about section-shell section-space" id="dentista">
           <div className="dentist-profile">
-            <img src="/images/dentista-sobre.jpg" alt="Dr. Rafael Almeida em ambiente odontológico" width="1400" height="2100" loading="lazy" />
+            <img src="/images/dentista-sobre.jpg" alt="Dra. Helena Almeida em ambiente odontológico" width="1280" height="1920" loading="lazy" />
             <div className="dentist-profile-copy">
-              <p className="eyebrow"><span aria-hidden="true" /> Dr. Rafael Almeida</p>
+              <p className="eyebrow"><span aria-hidden="true" /> Dra. Helena Almeida</p>
               <h2>Experiência clínica, escuta e acompanhamento humano.</h2>
-              <p>À frente da Clínica Lumea, o Dr. Rafael Almeida atua como cirurgião-dentista em Santos, acompanhando crianças e adultos em cuidados preventivos, estéticos e de reabilitação oral.</p>
+              <p>À frente da Clínica Lumea, a Dra. Helena Almeida atua como cirurgiã-dentista em Santos, acompanhando crianças e adultos em cuidados preventivos, estéticos e de reabilitação oral.</p>
               <p>Sua abordagem começa por uma avaliação cuidadosa e por uma conversa clara sobre necessidades, possibilidades e próximos passos. Cada indicação é explicada sem pressa e construída de forma individual.</p>
               <p>O atendimento combina planejamento, tecnologia e proximidade para que o paciente se sinta seguro antes, durante e depois de cada etapa do cuidado.</p>
               <div className="dentist-focus" aria-label="Áreas de cuidado">
