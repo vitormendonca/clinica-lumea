@@ -86,7 +86,7 @@ export default function Home() {
         </nav>
 
         <a className="button button-small" href={whatsappUrl} target="_blank" rel="noreferrer">
-          Testar agendamento <span aria-hidden="true">↗</span>
+          <span className="header-cta-label">Testar agendamento</span> <span aria-hidden="true">↗</span>
         </a>
       </header>
 
@@ -249,7 +249,9 @@ export default function Home() {
       </footer>
 
       <a className="floating-cta" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir demonstração de contato no WhatsApp">
-        <span aria-hidden="true">◉</span> WhatsApp
+        <span className="whatsapp-bubble" aria-hidden="true">
+          <span>☎</span>
+        </span>
       </a>
     </>
   );
