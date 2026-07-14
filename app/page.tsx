@@ -69,7 +69,7 @@ export default function Home() {
         <nav className="desktop-nav" aria-label="Navegação principal">
           <a href="#tratamentos">Tratamentos</a>
           <a href="#clinica">A clínica</a>
-          <a href="#equipe">Equipe</a>
+          <a href="#dentista">O dentista</a>
           <a href="#duvidas">Dúvidas</a>
         </nav>
 
@@ -98,7 +98,7 @@ export default function Home() {
             <div className="visual-orbit visual-orbit-one" />
             <div className="visual-orbit visual-orbit-two" />
             <div className="portrait-card">
-              <img src="/images/hero-atendimento.jpg" alt="Atendimento odontológico cuidadoso durante uma avaliação" width="1600" height="1067" fetchPriority="high" />
+              <img src="/images/hero-atendimento-novo.jpg" alt="Dentista conversando com uma paciente antes da avaliação" width="1600" height="1200" fetchPriority="high" />
             </div>
             <div className="visual-proof">
               <span className="proof-icon" aria-hidden="true">✓</span>
@@ -159,21 +159,21 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="team section-shell section-space" id="equipe">
-          <div className="section-heading split-heading">
-            <div>
-              <p className="eyebrow"><span aria-hidden="true" /> Equipe</p>
-              <h2>Confiança começa por saber quem vai cuidar de você.</h2>
-            </div>
-            <p>Uma equipe integrada, com diferentes áreas de atuação, para acompanhar cada etapa do seu cuidado.</p>
-          </div>
-          <div className="team-feature">
-            <img src="/images/atendimento.jpg" alt="Profissional analisando imagens odontológicas para planejar o atendimento" width="1600" height="1067" loading="lazy" />
-            <div className="team-feature-copy">
-              <p className="eyebrow"><span aria-hidden="true" /> Cuidado integrado</p>
-              <h3>Planejamento compartilhado para decisões mais seguras.</h3>
-              <p>Clínica geral, ortodontia e reabilitação trabalham de forma coordenada para oferecer um acompanhamento claro e individualizado.</p>
-              <a className="text-link" href={whatsappUrl} target="_blank" rel="noreferrer">Conhecer a equipe <span aria-hidden="true">↗</span></a>
+        <section className="dentist-about section-shell section-space" id="dentista">
+          <div className="dentist-profile">
+            <img src="/images/dentista-sobre.jpg" alt="Dr. Rafael Almeida em ambiente odontológico" width="1400" height="2100" loading="lazy" />
+            <div className="dentist-profile-copy">
+              <p className="eyebrow"><span aria-hidden="true" /> Dr. Rafael Almeida</p>
+              <h2>Experiência clínica, escuta e acompanhamento humano.</h2>
+              <p>À frente da Clínica Lumea, o Dr. Rafael Almeida atua como cirurgião-dentista em Santos, acompanhando crianças e adultos em cuidados preventivos, estéticos e de reabilitação oral.</p>
+              <p>Sua abordagem começa por uma avaliação cuidadosa e por uma conversa clara sobre necessidades, possibilidades e próximos passos. Cada indicação é explicada sem pressa e construída de forma individual.</p>
+              <p>O atendimento combina planejamento, tecnologia e proximidade para que o paciente se sinta seguro antes, durante e depois de cada etapa do cuidado.</p>
+              <div className="dentist-focus" aria-label="Áreas de cuidado">
+                <span>Prevenção</span>
+                <span>Estética</span>
+                <span>Reabilitação oral</span>
+              </div>
+              <a className="text-link" href={whatsappUrl} target="_blank" rel="noreferrer">Agendar uma avaliação <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </section>
