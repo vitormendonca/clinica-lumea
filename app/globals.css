@@ -110,7 +110,10 @@ h1 { margin-bottom: 1.5rem; max-width: 760px; overflow-wrap: break-word; color: 
 .treatment-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
 .treatment-card { min-height: 280px; padding: 1.7rem; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 24px; background: rgba(255,255,255,.85); transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
 .treatment-card:hover { transform: translateY(-5px); border-color: #a9ccc1; box-shadow: 0 18px 46px rgba(11,48,50,.08); }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .card-number { color: #7b9692; letter-spacing: .14em; font-size: .72rem; font-weight: 800; }
+.treatment-icon { width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid #b9dbd0; border-radius: 13px; background: var(--mint-soft); color: #287b69; }
+.treatment-icon svg { width: 19px; height: 19px; }
 .treatment-card h3 { margin: auto 0 .8rem; font-size: 1.35rem; }
 .treatment-card p { color: var(--muted); font-size: .88rem; line-height: 1.6; }
 .treatment-card a { margin-top: auto; display: flex; justify-content: space-between; font-size: .78rem; font-weight: 800; }

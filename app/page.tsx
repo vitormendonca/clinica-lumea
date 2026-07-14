@@ -1,4 +1,4 @@
-import { FaWhatsapp } from "react-icons/fa";
+import { FaRegSmile, FaShieldAlt, FaTeethOpen, FaTooth, FaWhatsapp } from "react-icons/fa";
 
 const whatsappUrl =
   "https://wa.me/5513988565225?text=Ol%C3%A1%2C%20encontrei%20o%20site%20da%20Cl%C3%ADnica%20Lumea%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20uma%20avalia%C3%A7%C3%A3o.";
@@ -6,21 +6,25 @@ const whatsappUrl =
 const treatments = [
   {
     number: "01",
+    icon: FaShieldAlt,
     title: "Prevenção",
     text: "Consultas, limpeza e acompanhamento para cuidar do sorriso em todas as fases da vida.",
   },
   {
     number: "02",
+    icon: FaTeethOpen,
     title: "Ortodontia",
     text: "Planejamento cuidadoso com opções adequadas às necessidades de crianças e adultos.",
   },
   {
     number: "03",
+    icon: FaRegSmile,
     title: "Estética",
     text: "Soluções individualizadas para quem busca equilíbrio, naturalidade e confiança ao sorrir.",
   },
   {
     number: "04",
+    icon: FaTooth,
     title: "Reabilitação",
     text: "Avaliação completa para recuperar conforto, função e qualidade de vida com segurança.",
   },
@@ -127,16 +131,23 @@ export default function Home() {
           </div>
 
           <div className="treatment-grid">
-            {treatments.map((treatment) => (
-              <article className="treatment-card" key={treatment.title}>
-                <span className="card-number">{treatment.number}</span>
-                <h3>{treatment.title}</h3>
-                <p>{treatment.text}</p>
-                <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label={`Pedir informações sobre ${treatment.title}`}>
-                  Pedir informações <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-            ))}
+            {treatments.map((treatment) => {
+              const TreatmentIcon = treatment.icon;
+
+              return (
+                <article className="treatment-card" key={treatment.title}>
+                  <div className="card-top">
+                    <span className="card-number">{treatment.number}</span>
+                    <span className="treatment-icon" aria-hidden="true"><TreatmentIcon /></span>
+                  </div>
+                  <h3>{treatment.title}</h3>
+                  <p>{treatment.text}</p>
+                  <a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label={`Pedir informações sobre ${treatment.title}`}>
+                    Pedir informações <span aria-hidden="true">↗</span>
+                  </a>
+                </article>
+              );
+            })}
           </div>
         </section>
 
