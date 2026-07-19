@@ -1,4 +1,13 @@
-import { FaRegSmile, FaShieldAlt, FaTeethOpen, FaTooth, FaWhatsapp } from "react-icons/fa";
+import {
+  FaRegClock,
+  FaRegComments,
+  FaRegSmile,
+  FaShieldAlt,
+  FaTeethOpen,
+  FaTooth,
+  FaUsers,
+  FaWhatsapp,
+} from "react-icons/fa";
 
 const whatsappUrl =
   "https://wa.me/5513988565225?text=Ol%C3%A1%21%20Quero%20um%20website%20estrat%C3%A9gico.";
@@ -104,28 +113,20 @@ export default function Home() {
             <div className="portrait-card">
               <img src="/images/hero-atendimento-novo.jpg" alt="Dentista conversando com uma paciente antes da avaliação" width="1600" height="1200" fetchPriority="high" />
             </div>
-            <div className="visual-proof">
-              <span className="proof-icon" aria-hidden="true">✓</span>
-              <span><strong>Informação clara</strong> em cada etapa</span>
-            </div>
-            <div className="visual-contact">
-              <span>Fale com a equipe</span>
-              <strong>Agendamento pelo WhatsApp</strong>
-            </div>
           </div>
         </section>
 
         <section className="trust-strip section-shell" aria-label="Diferenciais da clínica">
-          <div><span aria-hidden="true">◎</span> Atendimento infantil e adulto</div>
-          <div><span aria-hidden="true">◷</span> Avaliação com hora marcada</div>
-          <div><span aria-hidden="true">◇</span> Experiência acessível e clara</div>
+          <div><span aria-hidden="true"><FaUsers /></span> Atendimento infantil e adulto</div>
+          <div><span aria-hidden="true"><FaRegClock /></span> Avaliação com hora marcada</div>
+          <div><span aria-hidden="true"><FaRegComments /></span> Experiência acessível e clara</div>
         </section>
 
         <section className="treatments section-shell section-space" id="tratamentos">
           <div className="section-heading split-heading">
             <div>
               <p className="eyebrow"><span aria-hidden="true" /> Cuidado completo</p>
-              <h2>Tratamentos para cada fase da vida.</h2>
+              <h2>Ecossistema completo de tratamentos</h2>
             </div>
             <p>Conteúdo organizado pela necessidade do paciente, com linguagem simples e um próximo passo claro.</p>
           </div>
